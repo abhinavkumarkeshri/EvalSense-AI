@@ -1,0 +1,5 @@
+# Abhinav is the owner of all repository files
+* abhinavkumarkeshri
+
+# Protect CODEOWNERS file itself
+/.github/CODEOWNERS @abhinavkumarkeshri
